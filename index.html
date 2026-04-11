@@ -154,6 +154,10 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;justify-content
 .proj-live{font-size:.56rem;letter-spacing:.1em;text-transform:uppercase;color:var(--red3);padding:.16rem .52rem;border:1px solid var(--border-red);opacity:0;transition:opacity .3s}
 .project:hover .proj-live{opacity:1}
 
+/* HACKATHON BADGE */
+.proj-hackathon{font-size:.54rem;letter-spacing:.1em;text-transform:uppercase;color:#f59e0b;padding:.16rem .52rem;border:1px solid rgba(245,158,11,.3);background:rgba(245,158,11,.06);opacity:0;transition:opacity .3s}
+.project:hover .proj-hackathon{opacity:1}
+
 /* SKILLS */
 #skills{padding:7rem 3.5rem;border-top:1px solid var(--border);background:var(--bg2)}
 .skills-top{display:grid;grid-template-columns:1fr 2fr;gap:5rem;margin-bottom:4.5rem;align-items:end}
@@ -305,8 +309,8 @@ footer{padding:2rem 3.5rem;border-top:1px solid var(--border);display:flex;justi
     <div class="about-links">
       <a href="mailto:shukladevesh40@gmail.com" class="about-link">Email</a>
       <a href="https://chanakya-ai.streamlit.app" target="_blank" class="about-link">Live Demo ↗</a>
-      <a href="https://linkedin.com/in/devesh-shukla" target="_blank" class="about-link">LinkedIn ↗</a>
-      <a href="https://github.com/devesh-shukla" target="_blank" class="about-link">GitHub ↗</a>
+      <a href="https://linkedin.com/in/devesh-shukla23" target="_blank" class="about-link">LinkedIn ↗</a>
+      <a href="https://github.com/DeveshShukla23" target="_blank" class="about-link">GitHub ↗</a>
       <a href="Devesh_Shukla_Resume_BW_clean.pdf" download class="about-link">↓ Resume PDF</a>
     </div>
     <div class="about-stats">
@@ -321,8 +325,6 @@ footer{padding:2rem 3.5rem;border-top:1px solid var(--border);display:flex;justi
       <div class="profile-card-top">
         <div class="avatar-wrap">
           <div class="avatar">
-            <!-- TO ADD YOUR PHOTO: replace this canvas with:
-                 <img src="your-photo.jpg" style="width:88px;height:88px;border-radius:50%;object-fit:cover;display:block"> -->
             <canvas class="avatar-canvas" id="avCanvas" width="88" height="88"></canvas>
           </div>
           <div class="avatar-ring"></div>
@@ -349,9 +351,11 @@ footer{padding:2rem 3.5rem;border-top:1px solid var(--border);display:flex;justi
 <section id="work">
   <div class="section-header reveal">
     <div><div class="section-label">Selected projects</div><div class="section-title">Work</div></div>
-    <div class="section-count">06</div>
+    <div class="section-count">08</div>
   </div>
   <div class="projects">
+
+    <!-- PROJECT 01 -->
     <div class="project reveal" data-pi="0">
       <div class="proj-num">01</div>
       <div class="proj-info">
@@ -361,6 +365,8 @@ footer{padding:2rem 3.5rem;border-top:1px solid var(--border);display:flex;justi
       </div>
       <div class="proj-right"><div class="proj-arrow">→</div><div class="proj-year">2026</div><div class="proj-live">Live ↗</div></div>
     </div>
+
+    <!-- PROJECT 02 -->
     <div class="project reveal reveal-d1" data-pi="1">
       <div class="proj-num">02</div>
       <div class="proj-info">
@@ -370,6 +376,8 @@ footer{padding:2rem 3.5rem;border-top:1px solid var(--border);display:flex;justi
       </div>
       <div class="proj-right"><div class="proj-arrow">→</div><div class="proj-year">2026</div></div>
     </div>
+
+    <!-- PROJECT 03 -->
     <div class="project reveal reveal-d2" data-pi="2">
       <div class="proj-num">03</div>
       <div class="proj-info">
@@ -379,6 +387,8 @@ footer{padding:2rem 3.5rem;border-top:1px solid var(--border);display:flex;justi
       </div>
       <div class="proj-right"><div class="proj-arrow">→</div><div class="proj-year">2026</div></div>
     </div>
+
+    <!-- PROJECT 04 -->
     <div class="project reveal reveal-d3" data-pi="3">
       <div class="proj-num">04</div>
       <div class="proj-info">
@@ -388,6 +398,8 @@ footer{padding:2rem 3.5rem;border-top:1px solid var(--border);display:flex;justi
       </div>
       <div class="proj-right"><div class="proj-arrow">→</div><div class="proj-year">2026</div><div class="proj-live">Live ↗</div></div>
     </div>
+
+    <!-- PROJECT 05 -->
     <div class="project reveal reveal-d1" data-pi="4">
       <div class="proj-num">05</div>
       <div class="proj-info">
@@ -397,6 +409,8 @@ footer{padding:2rem 3.5rem;border-top:1px solid var(--border);display:flex;justi
       </div>
       <div class="proj-right"><div class="proj-arrow">→</div><div class="proj-year">2026</div></div>
     </div>
+
+    <!-- PROJECT 06 -->
     <div class="project reveal reveal-d2" data-pi="5">
       <div class="proj-num">06</div>
       <div class="proj-info">
@@ -406,6 +420,34 @@ footer{padding:2rem 3.5rem;border-top:1px solid var(--border);display:flex;justi
       </div>
       <div class="proj-right"><div class="proj-arrow">→</div><div class="proj-year">2026</div></div>
     </div>
+
+    <!-- PROJECT 07 — BMW GLOBAL SALES ANALYTICS -->
+    <div class="project reveal reveal-d3" data-pi="6">
+      <div class="proj-num">07</div>
+      <div class="proj-info">
+        <div class="proj-title">BMW Global Sales Analytics</div>
+        <div class="proj-sub">4-phase end-to-end project · Excel → MySQL → Python EDA/ML → Power BI · BMW M5 Black theme · 13 DAX measures · K-Means clustering · USA flagged for below-avg margin · India identified as untapped market</div>
+        <div class="proj-tags"><span class="tag">Power BI</span><span class="tag">MySQL</span><span class="tag">Python</span><span class="tag">K-Means</span><span class="tag">DAX</span><span class="tag">Excel</span><span class="tag">Scikit-Learn</span></div>
+      </div>
+      <div class="proj-right"><div class="proj-arrow">→</div><div class="proj-year">2026</div></div>
+    </div>
+
+    <!-- PROJECT 08 — MEDSATHI -->
+    <div class="project reveal reveal-d1" data-pi="7">
+      <div class="proj-num">08</div>
+      <div class="proj-info">
+        <div class="proj-title">MedSathi — AI Health Assistant</div>
+        <div class="proj-sub">Gemma Impact Hackathon 2025 · Health &amp; Sciences Track · Multilingual AI health guidance for rural India · Google Gemma via AI Studio · low-connectivity design · live deployed on Streamlit</div>
+        <div class="proj-tags"><span class="tag">Google Gemma</span><span class="tag">AI Studio</span><span class="tag">Streamlit</span><span class="tag">Python</span><span class="tag">GenAI</span><span class="tag">Healthcare</span></div>
+      </div>
+      <div class="proj-right">
+        <div class="proj-arrow">→</div>
+        <div class="proj-year">2025</div>
+        <div class="proj-live">Live ↗</div>
+        <div class="proj-hackathon">🏆 Hackathon</div>
+      </div>
+    </div>
+
   </div>
 </section>
 
@@ -417,11 +459,11 @@ footer{padding:2rem 3.5rem;border-top:1px solid var(--border);display:flex;justi
   </div>
   <div class="skills-grid reveal">
     <div class="sk"><div class="sk-icon">🐍</div><div class="sk-name">Languages</div><div class="sk-pills"><span class="pill">Python</span><span class="pill">SQL</span><span class="pill">R</span></div></div>
-    <div class="sk"><div class="sk-icon">🤖</div><div class="sk-name">ML / AI</div><div class="sk-pills"><span class="pill">Scikit-Learn</span><span class="pill">TensorFlow</span><span class="pill">Keras</span><span class="pill">LSTM</span><span class="pill">Random Forest</span><span class="pill">LLaMA3</span><span class="pill">Groq</span><span class="pill">Agentic AI</span></div></div>
-    <div class="sk"><div class="sk-icon">📊</div><div class="sk-name">Data Analysis</div><div class="sk-pills"><span class="pill">Pandas</span><span class="pill">NumPy</span><span class="pill">EDA</span><span class="pill">NLP</span><span class="pill">VADER</span><span class="pill">RFM</span><span class="pill">Feature Eng.</span><span class="pill">Anomaly Detection</span></div></div>
+    <div class="sk"><div class="sk-icon">🤖</div><div class="sk-name">ML / AI</div><div class="sk-pills"><span class="pill">Scikit-Learn</span><span class="pill">TensorFlow</span><span class="pill">Keras</span><span class="pill">LSTM</span><span class="pill">Random Forest</span><span class="pill">LLaMA3</span><span class="pill">Groq</span><span class="pill">Google Gemma</span><span class="pill">Agentic AI</span></div></div>
+    <div class="sk"><div class="sk-icon">📊</div><div class="sk-name">Data Analysis</div><div class="sk-pills"><span class="pill">Pandas</span><span class="pill">NumPy</span><span class="pill">EDA</span><span class="pill">NLP</span><span class="pill">VADER</span><span class="pill">RFM</span><span class="pill">Feature Eng.</span><span class="pill">K-Means</span><span class="pill">Anomaly Detection</span></div></div>
     <div class="sk"><div class="sk-icon">📈</div><div class="sk-name">Visualization</div><div class="sk-pills"><span class="pill">Power BI</span><span class="pill">DAX</span><span class="pill">Tableau</span><span class="pill">Plotly</span><span class="pill">Seaborn</span><span class="pill">Streamlit</span></div></div>
     <div class="sk"><div class="sk-icon">🗄️</div><div class="sk-name">Databases & Tools</div><div class="sk-pills"><span class="pill">MySQL</span><span class="pill">ETL Pipelines</span><span class="pill">AWS S3</span><span class="pill">Git</span><span class="pill">GitHub</span><span class="pill">Jupyter</span><span class="pill">VS Code</span><span class="pill">Excel</span></div></div>
-    <div class="sk"><div class="sk-icon">🧠</div><div class="sk-name">GenAI & Prompt Eng.</div><div class="sk-pills"><span class="pill">Prompt Engineering</span><span class="pill">LLaMA3 70B</span><span class="pill">Groq API</span><span class="pill">Multi-turn Chat</span><span class="pill">Voice I/O</span></div></div>
+    <div class="sk"><div class="sk-icon">🧠</div><div class="sk-name">GenAI & Prompt Eng.</div><div class="sk-pills"><span class="pill">Prompt Engineering</span><span class="pill">LLaMA3 70B</span><span class="pill">Google Gemma</span><span class="pill">Groq API</span><span class="pill">Multi-turn Chat</span><span class="pill">Voice I/O</span></div></div>
   </div>
 </section>
 
@@ -481,12 +523,13 @@ footer{padding:2rem 3.5rem;border-top:1px solid var(--border);display:flex;justi
         </div>
         <div class="readme-code" id="readmeSnippet">### 👋 Hi, I'm Devesh Shukla
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Live-8b0000?style=flat-square)](https://your-portfolio-url.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=flat-square&logo=linkedin)](https://linkedin.com/in/devesh-shukla)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live-8b0000?style=flat-square)](https://deveshshukla23.github.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=flat-square&logo=linkedin)](https://linkedin.com/in/devesh-shukla23)
 [![CHANAKYA](https://img.shields.io/badge/CHANAKYA_AI-Live_Demo-ef4444?style=flat-square)](https://chanakya-ai.streamlit.app)
+[![MedSathi](https://img.shields.io/badge/MedSathi-Live_Demo-22c55e?style=flat-square)](https://medsathi.streamlit.app)
 
 **Data Analyst · Data Scientist · ML & GenAI Developer**
-8 deployed projects · Python · TensorFlow · LLaMA3 · Power BI
+8 deployed projects · Python · TensorFlow · LLaMA3 · Google Gemma · Power BI
 
 > Building intelligent systems at the intersection of data, ML & GenAI.</div>
       </div>
@@ -502,11 +545,13 @@ footer{padding:2rem 3.5rem;border-top:1px solid var(--border);display:flex;justi
     <p class="contact-sub">Open to data science, ML engineering &amp; AI developer roles.</p>
     <a href="mailto:shukladevesh40@gmail.com" class="contact-email">shukladevesh40@gmail.com</a><br>
     <div class="socials">
-      <a href="https://linkedin.com/in/devesh-shukla" target="_blank" class="soc">LinkedIn</a>
+      <a href="https://linkedin.com/in/devesh-shukla23" target="_blank" class="soc">LinkedIn</a>
       <div class="soc-sep"></div>
-      <a href="https://github.com/devesh-shukla" target="_blank" class="soc">GitHub</a>
+      <a href="https://github.com/DeveshShukla23" target="_blank" class="soc">GitHub</a>
       <div class="soc-sep"></div>
       <a href="https://chanakya-ai.streamlit.app" target="_blank" class="soc">CHANAKYA Live</a>
+      <div class="soc-sep"></div>
+      <a href="https://medsathi.streamlit.app" target="_blank" class="soc">MedSathi Live</a>
       <div class="soc-sep"></div>
       <a href="tel:+916393952341" class="soc">+91 6393952341</a>
       <div class="soc-sep"></div>
@@ -600,7 +645,10 @@ const previews=[
   {label:'Food Delivery Sentiment NLP',c:['#001a08','#003316','#006328'],lines:['1,459 Google Reviews','5 ML + 2 DL Models','91.10% Accuracy','F1 Score: 91.25%'],ac:'#22c55e'},
   {label:'Quantium — Retail Analytics',c:['#0a0020','#180050','#2d0090'],lines:['500K+ Transactions','Lifestage Segmentation','Uplift Testing 3 Stores','Pearson + t-tests 95%CI'],ac:'#a855f7'},
   {label:'Blinkit Power BI · SQL · ML',c:['#1a1000','#3d2800','#6d4800'],lines:['$1.2M+ Sales Data','6 Custom DAX Measures','MySQL CTEs & Windows','Random Forest R²=0.97'],ac:'#eab308'},
+  {label:'BMW Global Sales Analytics',c:['#000408','#001628','#002040'],lines:['4-Phase End-to-End Project','13 DAX Measures · DateTable','K-Means Customer Clustering','India: Untapped Market'],ac:'#0066CC'},
+  {label:'MedSathi — AI Health Assistant',c:['#001a0a','#003318','#005a28'],lines:['Gemma Impact Hackathon 2025','Health & Sciences Track','Rural India · Multilingual AI','Live: medsathi.streamlit.app'],ac:'#22c55e'},
 ];
+
 const pv=document.getElementById('preview'),pvC=document.getElementById('pvCanvas'),pvL=document.getElementById('pvLabel'),pvCtx=pvC.getContext('2d');
 let pvOn=false;
 
